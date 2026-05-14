@@ -1,0 +1,2 @@
+https://www.kaggle.com/competitions/titanic/data
+https://www.kaggle.com/datasets/hussnainmamoon1/hormuz-shipping-crisis-2026-daily-dataset
